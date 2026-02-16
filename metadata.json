@@ -1,0 +1,7 @@
+{
+  "name": "Conecta Melhor - Tecnologia para Todos",
+  "description": "Uma plataforma intuitiva e acolhedora voltada para o público idoso, oferecendo tutoriais passo a passo sobre tecnologia e guias práticos para prevenção de golpes digitais.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
